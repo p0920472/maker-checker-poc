@@ -49,7 +49,6 @@ class MySQLIntegrationTests(TestCase):
         self.assertEqual(after["status"], "CLOSED")
         self.assertEqual(after["approved_by"], "CHECKER")
         self.assertTrue(after["approved_date"])
-        print(f"Result: {after["approved_date"]}")
 
     def test_concurrent_approvals(self):
         i = self.create(dict(FORM, status="PENDING_CHECKER"))
